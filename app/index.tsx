@@ -1,8 +1,6 @@
 import BottomSheet from "@gorhom/bottom-sheet";
 import { useRef, useState } from "react";
 import { Text, View } from "react-native";
-import PremiumBottomSheet from "./src/components/bottomsheet";
-import Button from "./src/components/button";
 import ExpandableTabBar from "./src/components/ExpandableTabBar";
 import AnimatedSplash from "./src/screens/splash";
 
@@ -369,7 +367,7 @@ export default function Index() {
           defaultValue="Option 1"
         />
       </View> */}
-      <View style={{ flex: 1, justifyContent: "center", padding: 16, marginTop:100 }}>
+      {/* <View style={{ flex: 1, justifyContent: "center", padding: 16, marginTop:100 }}>
         <Button title="Open Premium Sheet" onPress={openSheet} />
 
         <PremiumBottomSheet ref={sheetRef} title="Trending Options">
@@ -380,7 +378,7 @@ export default function Index() {
           <Text>💡 Recommended</Text>
         </PremiumBottomSheet>
 
-        </View>
+        </View> */}
         <View style={{ flex: 1 }}>
       <Text style={{ marginTop: 100, textAlign: "center", fontSize: 22, fontWeight: "bold", color: "green" }}>
         Expandable Tab Bar
